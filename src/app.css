@@ -1,0 +1,37 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@theme {
+  --color-primary: #8b0000; /* Blood Red */
+  --color-primary-content: #fca5a5;
+  --color-secondary: #4b0082; /* Indigo/Bruised Purple */
+  --color-secondary-content: #e0e7ff;
+  --color-accent: #334155; /* Cold Slate Grey */
+  --color-accent-content: #f1f5f9;
+  --color-neutral: #09090b; /* Zinc 950 (Almost Black) */
+  --color-neutral-content: #f4f4f5;
+  --color-base-100: #020617; /* Deep Navy Black */
+  --color-base-200: #0f172a;
+  --color-base-300: #1e293b;
+  --color-base-content: #cbd5e1; /* Pale Grey text */
+
+  --radius-selector: 0px; /* Sharp corners for harshness */
+  --radius-field: 0px;
+  --radius-box: 0px;
+}
+
+[data-theme="dysphoria"] {
+  --color-primary: #8b0000;
+  --primary-content: #fca5a5;
+  --color-secondary: #4b0082;
+  --secondary-content: #e0e7ff;
+  --color-accent: #334155;
+  --accent-content: #f1f5f9;
+  --color-neutral: #09090b;
+  --neutral-content: #f4f4f5;
+  --color-base-100: #020617;
+  --color-base-200: #0f172a;
+  --color-base-300: #1e293b;
+  --color-base-content: #cbd5e1;
+}
+
